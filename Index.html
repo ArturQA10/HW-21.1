@@ -9,7 +9,7 @@
     body {
       margin: 0;
       font-family: 'Segoe UI', sans-serif;
-      background-color: #000000;
+      background-color: #121212; /* Матовий черный */
       color: #f0f0f0;
     }
 
@@ -62,7 +62,7 @@
     .social-icons a {
       color: #00bfff;
       margin-right: 15px;
-      font-size: 2em; /* Увеличены иконки */
+      font-size: 2em;
       text-decoration: none;
       transition: color 0.3s ease;
     }
@@ -71,24 +71,29 @@
       color: #ffffff;
     }
 
-    .phone {
+    .phone,
+    .email {
       font-size: 1em;
       color: #cccccc;
       margin-top: 10px;
     }
 
     .summary,
-    .skills {
+    .skills,
+    .experience,
+    .courses {
       max-width: 900px;
       margin: 40px auto;
-      background-color: #111111;
+      background-color: #1a1a1a; /* Матовая подложка */
       padding: 30px;
       border-radius: 8px;
       box-shadow: 0 0 10px #00bfff33;
     }
 
     .summary h2,
-    .skills h2 {
+    .skills h2,
+    .experience h2,
+    .courses h2 {
       font-size: 1.5em;
       margin-bottom: 20px;
       color: #00bfff;
@@ -115,18 +120,41 @@
       flex: 1;
     }
 
-    .skills-grid li {
+    .skills-grid li,
+    .experience li,
+    .courses li {
       margin-bottom: 10px;
       color: #dddddd;
       position: relative;
       padding-left: 25px;
     }
 
-    .skills-grid li::before {
+    .skills-grid li::before,
+    .experience li::before,
+    .courses li::before {
       content: "-";
       position: absolute;
       left: 0;
       color: #00bfff;
+    }
+
+    .job h3 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #dddddd;
+    }
+
+    .job .date {
+      font-size: 0.9em;
+      color: #888888;
+      margin-left: 10px;
+    }
+
+    .experience ul,
+    .courses ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
     }
 
     @media (max-width: 768px) {
@@ -134,10 +162,6 @@
         flex-direction: column;
         align-items: center;
         text-align: center;
-      }
-
-      .social-icons {
-        justify-content: center;
       }
 
       .skills-grid {
@@ -157,14 +181,14 @@
       <div class="title">Junior QA Engineer</div>
 
       <div class="social-icons">
-        <a href="#"><i class="fab fa-github"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/arturnersisyan" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/arturnersisyan" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/arturnersisyan" target="_blank"><i class="fab fa-linkedin"></i></a>
       </div>
 
-      <div class="phone"> +38 (073) 135-59-51</div>
-<div class="email"> Makaceli.n.a@icloud.com</div>
-     </div> 
+      <div class="phone">+38 (073) 135-59-51</div>
+      <div class="email">Makaceli.n.a@icloud.com</div>
+    </div> 
   </div>
 
   <div class="summary">
@@ -201,5 +225,37 @@
     </div>
   </div>
 
-</body>
-</html>
+  <div class="experience">
+    <h2>EXPERIENCE</h2>
+    <div class="job">
+      <h3>QA Engineer, VCHASNO group <span class="date">(Jan 2023 – Present)</span></h3>
+      <ul>
+        <li>Writing user documentation</li>
+        <li>Developing and executing test cases</li>
+        <li>Reporting bugs into JIRA</li>
+        <li>Writing backend tests in Postman</li>
+        <li>Writing UI tests</li>
+        <li>Creating and maintaining test documentation (test plan, test strategy, test cases, bug reports, regression reports, checklists, E2E scenarios)</li>
+        <li>Requirements analysis and clarification</li>
+        <li>Web-services testing (REST API) using Postman, Swagger, Chrome DevTools</li>
+        <li>Exploratory, functional, usability, release support, and smoke testing</li>
+        <li>Estimation, prioritization, and coordination of testing activities</li>
+        <li>Customer support experience</li>
+        <li>Demo preparation and demonstration</li>
+        <li>Onboarding new team members</li>
+        <li>Monitoring the testing process</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Customer Support Specialist L1 <span class="date">(2022 – 2023 )</span></h3>
+      <h3>Customer Support Specialist L2 <span class="date">(2023 – Present )</span></h3>
+      <ul>
+        <li>Analyzing and processing information</li>
+        <li>Handling organizational and technical matters</li>
+        <li>Organizing the digital workspace and documentation</li>
+        <li>Assisting with event coordination</li>
+        <li>Administering workflows and coordinating team tasks</li>
+        <li>Handling inbound and outbound calls</li>
+        <li>Interacting with internal teams, partners, and clients</li>
+        <li>Following detailed instructions
